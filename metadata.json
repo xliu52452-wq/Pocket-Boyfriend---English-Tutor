@@ -1,0 +1,7 @@
+{
+  "name": "💗Pocket Boyfriend - English Tutor",
+  "description": "A charming, mobile-first English learning assistant that helps you with quick phrases, scenario rehearsals, and emotional support.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
